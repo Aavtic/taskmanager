@@ -1,0 +1,75 @@
+#tasks-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.task-div {
+    background-color: orange;
+    border: 2px solid;
+    border-radius: 20px;
+    width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.task-text {
+    margin-left: 10px;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+.item-title {
+    border: transparent;
+    background-color: #f5ca84;
+    color: black;
+    font-size: 1.7rem;
+    margin-bottom: 5px;
+}
+
+.item-desc {
+    border: transparent;
+    background-color: #f5ca84;
+    color: black;
+    font-size: 1.2rem;
+}
+
+.item-title-edit {
+    border: 2px solid;
+}
+
+.item-desc-edit {
+    border: 2px solid;
+}
+
+
+.title-div {
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 10px;
+}
+
+.right button {
+    width: 100%;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    padding: 5px;
+    background-color: blue;
+}
+
+.delete-btn {
+    background-color: #db2c43 !important;
+}
+
+
+.edit-btn {
+    margin-right: 20px;
+}

@@ -1,0 +1,36 @@
+body {
+    background-color: #f5ca84;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#heading {
+    text-align: center;
+    font-size: 3rem;
+    text-decoration: underline;
+    text-decoration-color: aqua;
+    border: 2px solid black;
+}
+#create-task-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+}
+.create-task-cls {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid;
+    width: 250px;
+}
+
+.entry-name {
+    font-size: 1.3rem;
+}
